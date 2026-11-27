@@ -3,7 +3,7 @@
 # License LGPL-3.0 or later (http://www.gnu.org/licenses/lgpl).
 {
     'name': 'Chatter Toggle (Odoo 20)',
-    'version': '20.0.1.0.4',
+    'version': '20.0.1.0.5',
     'category': 'Productivity',
     'summary': 'Toggle button to show or hide the chatter panel in form views',
     'description': """
